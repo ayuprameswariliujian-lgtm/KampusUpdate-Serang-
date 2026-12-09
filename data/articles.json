@@ -1,0 +1,36 @@
+
+[
+    {
+        "id": "article-001",
+        "title": "Mengenal Program Studi di UNPAM Kampus Serang",
+        "category": "Akademik",
+        "excerpt": "Kenali bidang studi yang tersedia di Kampus Serang, mulai dari teknik, sains, sosial, hukum, ekonomi, hingga sistem informasi.",
+        "content": "Universitas Pamulang Kampus Serang memiliki berbagai pilihan program studi. Daftar program studi yang ditampilkan pada situs resmi kampus meliputi Teknik Elektro, Teknik Mesin, Matematika, Kimia, Biologi, Administrasi Negara, Ilmu Pemerintahan, Ilmu Hukum, Manajemen, Sistem Komputer, Akuntansi, dan Sistem Informasi. Calon mahasiswa dapat mengenali minat dan rencana pendidikan melalui informasi program studi pada situs resmi UNPAM Kampus Serang.",
+        "author": "Redaksi KampusUpdate",
+        "date": "2026-12-08",
+        "image": "images/hero-kampus.jpg",
+        "sourceUrl": "https://serang.unpam.ac.id/"
+    },
+    {
+        "id": "article-002",
+        "title": "Mengapa Mahasiswa Perlu Memahami Kalender Akademik?",
+        "category": "Akademik",
+        "excerpt": "Kalender akademik membantu mahasiswa merencanakan kegiatan perkuliahan, ujian, registrasi, dan masa libur secara lebih teratur.",
+        "content": "Kalender akademik merupakan informasi penting bagi mahasiswa. Dokumen ini memuat rangkaian kegiatan pendidikan seperti registrasi, awal perkuliahan, ujian tengah semester, ujian akhir semester, dan masa libur. Dengan memahami kalender akademik, mahasiswa dapat mengatur waktu belajar dan mempersiapkan kegiatan perkuliahan dengan lebih baik.",
+        "author": "Redaksi KampusUpdate",
+        "date": "2026-12-07",
+        "image": "images/kampus-malam.jpg",
+        "sourceUrl": "https://serang.unpam.ac.id/kalender-akademik"
+    },
+    {
+        "id": "article-003",
+        "title": "Mengembangkan Soft Skill melalui Kegiatan Kampus",
+        "category": "Kemahasiswaan",
+        "excerpt": "Seminar, workshop, organisasi, dan pengabdian masyarakat dapat menjadi ruang untuk melatih komunikasi, kerja sama, dan kepemimpinan.",
+        "content": "Kegiatan kampus menjadi ruang pembelajaran di luar perkuliahan. Melalui seminar dan workshop, mahasiswa dapat menambah wawasan. Kegiatan organisasi dan kepanitiaan membantu melatih komunikasi, kerja sama tim, kepemimpinan, serta tanggung jawab. Mahasiswa dapat mengikuti kegiatan sesuai minat sambil tetap menyeimbangkannya dengan tanggung jawab akademik.",
+        "author": "Redaksi KampusUpdate",
+        "date": "2026-12-06",
+        "image": "images/kegiatan-mahasiswa.jpg",
+        "sourceUrl": ""
+    }
+]

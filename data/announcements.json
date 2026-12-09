@@ -1,0 +1,53 @@
+
+[
+    {
+        "id": "announcement-001",
+        "category": "Kalender Akademik",
+        "title": "Kalender Akademik Semester Gasal 2026/2027",
+        "dateLabel": "2026/2027",
+        "excerpt": "Kalender akademik UNPAM Kampus Serang menjadi acuan rangkaian kegiatan akademik pada semester gasal tahun akademik 2026/2027.",
+        "content": "Halaman kalender akademik resmi UNPAM Kampus Serang menyediakan informasi kegiatan akademik Tahun Akademik 2026/2027. Ringkasan pada halaman tersebut mencakup pendaftaran dan registrasi pada Juli–Agustus 2026, awal perkuliahan pada Agustus 2026, Ujian Tengah Semester pada Oktober 2026, periode Ujian Akhir Semester dan libur pada Desember 2026–Januari 2027, serta awal perkuliahan semester genap pada Februari 2027. Periksa halaman resmi kampus untuk detail jadwal dan pembaruan.",
+        "author": "Informasi Akademik",
+        "sourceUrl": "https://serang.unpam.ac.id/kalender-akademik"
+    },
+    {
+        "id": "announcement-002",
+        "category": "Akademik",
+        "title": "Awal Perkuliahan Semester Gasal",
+        "dateLabel": "31 AGUSTUS 2026",
+        "excerpt": "Ringkasan kalender akademik mencantumkan 31 Agustus 2026 sebagai awal perkuliahan Reguler A, B, dan CS kelompok mata kuliah semester gasal.",
+        "content": "Pada kalender akademik UNPAM Kampus Serang Tahun Akademik 2026/2027, 31 Agustus 2026 tercantum sebagai awal perkuliahan Reguler A, B, dan CS kelompok mata kuliah semester gasal. Mahasiswa tetap perlu memeriksa jadwal kelas dan informasi akademik yang disampaikan oleh program studi masing-masing.",
+        "author": "Informasi Akademik",
+        "sourceUrl": "https://serang.unpam.ac.id/kalender-akademik"
+    },
+    {
+        "id": "announcement-003",
+        "category": "Akademik",
+        "title": "Periode Ujian Tengah Semester",
+        "dateLabel": "OKTOBER 2026",
+        "excerpt": "Kalender akademik UNPAM Kampus Serang mencantumkan pelaksanaan Ujian Tengah Semester pada Oktober 2026.",
+        "content": "Ringkasan kalender akademik Semester Gasal Tahun Akademik 2026/2027 mencantumkan Ujian Tengah Semester pada Oktober 2026. Mahasiswa perlu mengikuti jadwal ujian sesuai kelas dan mata kuliah. Untuk tanggal, sesi, dan ketentuan lebih rinci, periksa pengumuman program studi atau kanal resmi akademik.",
+        "author": "Informasi Akademik",
+        "sourceUrl": "https://serang.unpam.ac.id/kalender-akademik"
+    },
+    {
+        "id": "announcement-004",
+        "category": "Akademik",
+        "title": "Periode Ujian Akhir Semester dan Libur",
+        "dateLabel": "DES 2026 – JAN 2027",
+        "excerpt": "Periode Desember 2026 hingga Januari 2027 pada kalender akademik mencakup Ujian Akhir Semester Ganjil dan masa libur.",
+        "content": "Kalender akademik UNPAM Kampus Serang mencantumkan periode Desember 2026 hingga Januari 2027 untuk pelaksanaan Ujian Akhir Semester Ganjil dan masa libur. Mahasiswa disarankan menyiapkan kebutuhan ujian dan memeriksa jadwal yang diumumkan oleh program studi masing-masing.",
+        "author": "Informasi Akademik",
+        "sourceUrl": "https://serang.unpam.ac.id/kalender-akademik"
+    },
+    {
+        "id": "announcement-005",
+        "category": "Akademik",
+        "title": "Rencana Awal Perkuliahan Semester Genap",
+        "dateLabel": "FEBRUARI 2027",
+        "excerpt": "Ringkasan kalender akademik UNPAM Kampus Serang mencantumkan Februari 2027 sebagai awal perkuliahan semester genap.",
+        "content": "Awal perkuliahan Semester Genap Tahun Akademik 2026/2027 tercantum pada Februari 2027 dalam ringkasan kalender akademik UNPAM Kampus Serang. Mahasiswa dapat mempersiapkan semester berikutnya dengan memeriksa jadwal registrasi, pengisian rencana studi, dan pengumuman resmi kampus.",
+        "author": "Informasi Akademik",
+        "sourceUrl": "https://serang.unpam.ac.id/kalender-akademik"
+    }
+]

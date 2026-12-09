@@ -1,0 +1,886 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KampusUpdate - Portal berita, artikel, dan pengumuman Universitas Pamulang Kampus Serang.">
+    <meta name="theme-color" content="#101c33">
+
+    <title>KampusUpdate Serang | Portal Informasi UNPAM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <div class="topbar-brand">
+                <span class="status-dot"></span>
+                PORTAL INFORMASI UNPAM KAMPUS SERANG
+            </div>
+
+            <time id="todayDate">Memuat tanggal...</time>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a class="brand" href="#home" aria-label="KampusUpdate Serang - Beranda">
+                <span class="brand-mark">K</span>
+
+                <span class="brand-copy">
+                    Kampus<span>Update</span>
+                    <small>UNIVERSITAS PAMULANG · KAMPUS SERANG</small>
+                </span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Buka navigasi"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="mainNav" aria-label="Navigasi utama">
+                <a href="#home">Beranda</a>
+                <a href="#berita">Berita</a>
+                <a href="#artikel">Artikel</a>
+                <a href="#pengumuman">Pengumuman</a>
+                <a href="#profil">Profil Kampus</a>
+                <a href="#redaksi" class="nav-cta">Ruang Redaksi <span>↗</span></a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-orbit hero-orbit-one"></div>
+            <div class="hero-orbit hero-orbit-two"></div>
+
+            <div class="container hero-layout">
+
+                <div class="hero-copy">
+
+                    <div class="eyebrow">
+                        <span></span>
+                        UNIVERSITAS PAMULANG · KAMPUS SERANG
+                    </div>
+
+                    <h1>
+                        Informasi Kampus,<br>
+                        <em>Inspirasi Masa Depan.</em>
+                    </h1>
+
+                    <p>
+                        Kanal informasi yang menyajikan berita, artikel,
+                        pengumuman, dan cerita seputar kegiatan akademik
+                        serta kehidupan kampus UNPAM Serang.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#berita">
+                            Jelajahi Berita <span>↗</span>
+                        </a>
+
+                        <a class="button button-ghost" href="#profil">
+                            Kenali Kampus <span>→</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-signature">
+                        <span class="signature-icon">U</span>
+
+                        <span>
+                            <strong>UNPAM Kampus Serang</strong>
+                            <small>Berbagi informasi, membangun inspirasi.</small>
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="hero-photo">
+
+                        <img
+                            src="images/hero-kampus.jpg"
+                            alt="Ilustrasi mahasiswa berdiskusi di lingkungan kampus"
+                            onerror="this.onerror=null;this.src='images/hero-kampus.jpg'">
+
+                        <div class="hero-photo-shade"></div>
+
+                        <div class="hero-photo-caption">
+                            <span class="photo-label">CAMPUS STORIES</span>
+
+                            <h2>
+                                Setiap cerita<br>
+                                punya makna.
+                            </h2>
+
+                            <p>Berita · Artikel · Informasi Akademik</p>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-info">
+                        <span class="floating-star">✦</span>
+
+                        <span>
+                            <strong>Stay Informed</strong>
+                            <small>Update informasi kampus dalam satu tempat.</small>
+                        </span>
+                    </div>
+
+                    <div class="visual-index">
+                        KAMPUSUPDATE SERANG / 2026
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TICKER BERITA -->
+        <section class="ticker-bar" aria-label="Berita terbaru">
+
+            <div class="container ticker-inner">
+
+                <span class="ticker-label">
+                    <b>✦</b> TERKINI
+                </span>
+
+                <p id="tickerContent">
+                    Memuat berita terbaru...
+                </p>
+
+            </div>
+        </section>
+
+        <!-- STATUS AJAX -->
+        <div class="container">
+            <div
+                class="data-status"
+                id="dataStatus"
+                role="status"
+                aria-live="polite">
+                Sedang mengambil data publikasi...
+            </div>
+        </div>
+
+        <!-- KATEGORI INFORMASI -->
+        <section class="section category-section" id="kategori">
+
+            <div class="container">
+
+                <div class="section-kicker-row">
+                    <span>01 / JELAJAHI INFORMASI</span>
+                    <span>UNPAM KAMPUS SERANG</span>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow-light">Pilih topik yang kamu cari</span>
+
+                        <h2>
+                            Kategori <em>Informasi.</em>
+                        </h2>
+
+                        <p>
+                            Temukan informasi kampus berdasarkan bidang
+                            dan topik yang ingin kamu ketahui.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="category-grid" id="categoryGrid">
+
+                    <button class="category-card" type="button" data-category="Akademik">
+                        <span class="category-number">01</span>
+                        <span class="category-icon">▤</span>
+                        <strong>Akademik</strong>
+                        <small>Kalender, perkuliahan, dan layanan akademik.</small>
+                        <span class="category-arrow">↗</span>
+                    </button>
+
+                    <button class="category-card" type="button" data-category="Kegiatan">
+                        <span class="category-number">02</span>
+                        <span class="category-icon">✳</span>
+                        <strong>Kegiatan</strong>
+                        <small>Seminar, workshop, dan aktivitas kampus.</small>
+                        <span class="category-arrow">↗</span>
+                    </button>
+
+                    <button class="category-card" type="button" data-category="Kemahasiswaan">
+                        <span class="category-number">03</span>
+                        <span class="category-icon">♧</span>
+                        <strong>Kemahasiswaan</strong>
+                        <small>Organisasi, pengembangan diri, dan komunitas.</small>
+                        <span class="category-arrow">↗</span>
+                    </button>
+
+                    <button class="category-card" type="button" data-category="Prestasi">
+                        <span class="category-number">04</span>
+                        <span class="category-icon">✧</span>
+                        <strong>Prestasi</strong>
+                        <small>Pencapaian, kompetisi, dan apresiasi.</small>
+                        <span class="category-arrow">↗</span>
+                    </button>
+
+                    <button class="category-card" type="button" data-category="PMB">
+                        <span class="category-number">05</span>
+                        <span class="category-icon">⌂</span>
+                        <strong>PMB</strong>
+                        <small>Informasi penerimaan mahasiswa baru.</small>
+                        <span class="category-arrow">↗</span>
+                    </button>
+
+                    <button class="category-card" type="button" data-category="Kerja Sama">
+                        <span class="category-number">06</span>
+                        <span class="category-icon">⇄</span>
+                        <strong>Kerja Sama</strong>
+                        <small>Kolaborasi kampus dan mitra eksternal.</small>
+                        <span class="category-arrow">↗</span>
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BERITA -->
+        <section class="section news-section" id="berita">
+
+            <div class="container">
+
+                <div class="section-kicker-row">
+                    <span>02 / CAMPUS NEWS</span>
+                    <span>BERITA UNPAM SERANG</span>
+                </div>
+
+                <div class="section-heading heading-split">
+
+                    <div>
+                        <span class="eyebrow-light">Kabar dan perkembangan</span>
+
+                        <h2>Berita <em>Kampus.</em></h2>
+
+                        <p>
+                            Ikuti kegiatan dan informasi terbaru dari
+                            Universitas Pamulang Kampus Serang.
+                        </p>
+                    </div>
+
+                    <a
+                        class="inline-link"
+                        href="https://serang.unpam.ac.id/berita/"
+                        target="_blank"
+                        rel="noopener">
+                        Buka kanal berita resmi ↗
+                    </a>
+
+                </div>
+
+                <div class="toolbar">
+
+                    <div class="filter-list" id="categoryFilters" aria-label="Filter kategori berita">
+
+                        <button class="filter-button active" type="button" data-category="Semua">
+                            Semua
+                        </button>
+
+                        <button class="filter-button" type="button" data-category="Akademik">
+                            Akademik
+                        </button>
+
+                        <button class="filter-button" type="button" data-category="Kegiatan">
+                            Kegiatan
+                        </button>
+
+                        <button class="filter-button" type="button" data-category="Kemahasiswaan">
+                            Kemahasiswaan
+                        </button>
+
+                        <button class="filter-button" type="button" data-category="Prestasi">
+                            Prestasi
+                        </button>
+
+                        <button class="filter-button" type="button" data-category="PMB">
+                            PMB
+                        </button>
+
+                        <button class="filter-button" type="button" data-category="Kerja Sama">
+                            Kerja Sama
+                        </button>
+
+                    </div>
+
+                    <label class="search-box">
+                        <span>⌕</span>
+
+                        <input
+                            id="searchInput"
+                            type="search"
+                            placeholder="Cari berita..."
+                            aria-label="Cari berita kampus">
+                    </label>
+
+                </div>
+
+                <div class="publication-grid" id="newsGrid"></div>
+
+                <div class="empty-state" id="newsEmptyState" hidden>
+                    <span>⌕</span>
+                    <strong>Berita tidak ditemukan</strong>
+                    <p>Coba kata kunci atau kategori lain.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ARTIKEL -->
+        <section class="section article-section" id="artikel">
+
+            <div class="container">
+
+                <div class="section-kicker-row">
+                    <span>03 / CAMPUS INSIGHT</span>
+                    <span>ARTIKEL DAN WAWASAN</span>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow-light">Bacaan pilihan</span>
+
+                        <h2>Artikel <em>Inspiratif.</em></h2>
+
+                        <p>
+                            Artikel informatif seputar pendidikan,
+                            kehidupan mahasiswa, dan pengembangan diri.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="publication-grid" id="articlesGrid"></div>
+
+                <div class="empty-state" id="articleEmptyState" hidden>
+                    <span>▤</span>
+                    <strong>Belum ada artikel</strong>
+                    <p>Artikel akan ditampilkan di bagian ini.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PENGUMUMAN -->
+        <section class="section announcement-section" id="pengumuman">
+
+            <div class="container">
+
+                <div class="section-kicker-row">
+                    <span>04 / CAMPUS ANNOUNCEMENT</span>
+                    <span>INFORMASI PENTING</span>
+                </div>
+
+                <div class="section-heading heading-split">
+
+                    <div>
+                        <span class="eyebrow-light">Jangan sampai terlewat</span>
+
+                        <h2>Pengumuman <em>Kampus.</em></h2>
+
+                        <p>
+                            Informasi kalender akademik dan agenda penting
+                            untuk mahasiswa.
+                        </p>
+                    </div>
+
+                    <a
+                        class="inline-link"
+                        href="https://serang.unpam.ac.id/kalender-akademik"
+                        target="_blank"
+                        rel="noopener">
+                        Kalender akademik resmi ↗
+                    </a>
+
+                </div>
+
+                <div class="announcement-grid" id="announcementList"></div>
+
+                <div class="empty-state" id="announcementEmptyState" hidden>
+                    <strong>Belum ada pengumuman</strong>
+                    <p>Informasi akan ditampilkan di sini.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROFIL KAMPUS -->
+        <section class="profile-section" id="profil">
+
+            <div class="container profile-layout">
+
+                <div class="profile-copy">
+                    <span class="eyebrow-light">Mengenal kampus</span>
+
+                    <h2>
+                        Universitas Pamulang<br>
+                        <em>Kampus Serang.</em>
+                    </h2>
+
+                    <p>
+                        UNPAM Kampus Serang merupakan bagian dari
+                        Universitas Pamulang yang berlokasi di Kecamatan
+                        Walantaka, Kota Serang, Provinsi Banten.
+                        Kampus ini menyediakan pilihan program studi
+                        dari berbagai bidang ilmu.
+                    </p>
+
+                    <a
+                        class="button button-primary"
+                        href="https://serang.unpam.ac.id/"
+                        target="_blank"
+                        rel="noopener">
+                        Kunjungi Situs Resmi ↗
+                    </a>
+                </div>
+
+                <div class="profile-details">
+
+                    <div class="profile-fact">
+                        <span class="fact-icon">⌖</span>
+
+                        <div>
+                            <strong>Alamat Kampus Serang</strong>
+
+                            <p>
+                                Jl. Lintas Serang–Jakarta, Kampung Malandang,
+                                Kel. Kelodran, Kec. Walantaka,
+                                Kota Serang, Banten 42183.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="profile-fact">
+                        <span class="fact-icon">▤</span>
+
+                        <div>
+                            <strong>Program Studi</strong>
+
+                            <p>
+                                Informasi program studi tersedia pada
+                                laman resmi UNPAM Kampus Serang.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="profile-fact">
+                        <span class="fact-icon">↗</span>
+
+                        <div>
+                            <strong>Informasi Resmi</strong>
+
+                            <p>
+                                Periksa situs resmi kampus untuk informasi
+                                akademik, program studi, fasilitas,
+                                dan penerimaan mahasiswa baru.
+                            </p>
+
+                            <a
+                                href="https://serang.unpam.ac.id/"
+                                target="_blank"
+                                rel="noopener">
+                                serang.unpam.ac.id ↗
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="container program-panel">
+
+                <div class="program-panel-heading">
+                    <span>PROGRAM STUDI</span>
+                    <span>DAFTAR PADA SITUS RESMI UNPAM SERANG</span>
+                </div>
+
+                <div class="program-tags">
+                    <span>Teknik Elektro</span>
+                    <span>Teknik Mesin</span>
+                    <span>Matematika</span>
+                    <span>Kimia</span>
+                    <span>Biologi</span>
+                    <span>Administrasi Negara</span>
+                    <span>Ilmu Pemerintahan</span>
+                    <span>Ilmu Hukum</span>
+                    <span>Manajemen</span>
+                    <span>Sistem Komputer</span>
+                    <span>Akuntansi</span>
+                    <span>Sistem Informasi</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RUANG REDAKSI -->
+        <section class="section editorial-section" id="redaksi">
+
+            <div class="container">
+
+                <div class="section-kicker-row">
+                    <span>05 / EDITORIAL WORKSPACE</span>
+                    <span>PENGELOLAAN PUBLIKASI</span>
+                </div>
+
+                <div class="section-heading heading-split">
+
+                    <div>
+                        <span class="eyebrow-light">Content management</span>
+
+                        <h2>Ruang <em>Redaksi.</em></h2>
+
+                        <p>
+                            Simulasi pengelolaan berita, artikel, dan
+                            pengumuman KampusUpdate.
+                        </p>
+                    </div>
+
+                    <span class="editor-badge">
+                        <i></i> EDITORIAL DESK
+                    </span>
+
+                </div>
+
+                <div class="editorial-layout">
+
+                    <!-- FORM TAMBAH PUBLIKASI -->
+                    <section class="editor-card" aria-labelledby="formHeading">
+
+                        <div class="editor-card-title">
+
+                            <div>
+                                <span>01 / CREATE</span>
+                                <h3 id="formHeading">Tambah Publikasi</h3>
+                            </div>
+
+                            <b>✳</b>
+                        </div>
+
+                        <form id="publicationForm" novalidate>
+
+                            <div class="form-row">
+
+                                <div class="form-field">
+                                    <label for="authorName">
+                                        Nama penulis <em>*</em>
+                                    </label>
+
+                                    <input
+                                        id="authorName"
+                                        type="text"
+                                        maxlength="50"
+                                        placeholder="Nama penulis"
+                                        required>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="publicationType">
+                                        Jenis publikasi <em>*</em>
+                                    </label>
+
+                                    <select id="publicationType" required>
+                                        <option value="">Pilih jenis</option>
+                                        <option value="news">Berita</option>
+                                        <option value="article">Artikel</option>
+                                        <option value="announcement">Pengumuman</option>
+                                    </select>
+                                </div>
+
+                            </div>
+
+                            <div class="form-field">
+                                <label for="publicationCategory">
+                                    Kategori <em>*</em>
+                                </label>
+
+                                <select id="publicationCategory" required>
+                                    <option value="">Pilih kategori</option>
+                                    <option>Akademik</option>
+                                    <option>Kegiatan</option>
+                                    <option>Kemahasiswaan</option>
+                                    <option>Prestasi</option>
+                                    <option>PMB</option>
+                                    <option>Kerja Sama</option>
+                                    <option>Teknologi</option>
+                                    <option>Pengumuman</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="publicationTitle">
+                                    Judul publikasi <em>*</em>
+                                </label>
+
+                                <input
+                                    id="publicationTitle"
+                                    type="text"
+                                    minlength="8"
+                                    maxlength="120"
+                                    placeholder="Masukkan judul publikasi"
+                                    required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="publicationExcerpt">
+                                    Ringkasan <em>*</em>
+                                </label>
+
+                                <textarea
+                                    id="publicationExcerpt"
+                                    minlength="20"
+                                    maxlength="300"
+                                    rows="3"
+                                    placeholder="Ringkasan singkat untuk kartu publikasi"
+                                    required></textarea>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="publicationContent">
+                                    Isi lengkap <em>*</em>
+                                </label>
+
+                                <textarea
+                                    id="publicationContent"
+                                    minlength="30"
+                                    rows="5"
+                                    placeholder="Tuliskan isi lengkap publikasi"
+                                    required></textarea>
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="form-field">
+                                    <label for="publicationDate">
+                                        Tanggal publikasi <em>*</em>
+                                    </label>
+
+                                    <input
+                                        id="publicationDate"
+                                        type="date"
+                                        required>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="publicationSource">
+                                        Link sumber (opsional)
+                                    </label>
+
+                                    <input
+                                        id="publicationSource"
+                                        type="url"
+                                        placeholder="https://...">
+                                </div>
+
+                            </div>
+
+                            <button class="submit-button" type="submit">
+                                <span>Publikasikan Sekarang</span>
+                                <b>↗</b>
+                            </button>
+
+                            <p
+                                class="form-feedback"
+                                id="formFeedback"
+                                role="status"
+                                aria-live="polite">
+                            </p>
+
+                        </form>
+                    </section>
+
+                    <!-- DAFTAR PUBLIKASI -->
+                    <section class="editor-card management-card" aria-labelledby="managementHeading">
+
+                        <div class="editor-card-title">
+
+                            <div>
+                                <span>02 / MANAGE</span>
+                                <h3 id="managementHeading">Daftar Publikasi</h3>
+                            </div>
+
+                            <b class="count-badge" id="publicationCount">0</b>
+                        </div>
+
+                        <p class="management-intro">
+                            Data yang ditambahkan lewat formulir akan tersimpan
+                            pada browser ini dan dapat dihapus kembali.
+                        </p>
+
+                        <div class="managed-list" id="managedList"></div>
+
+                    </section>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section class="contact-band">
+
+            <div class="container contact-inner">
+
+                <div>
+                    <span>OFFICIAL CAMPUS INFORMATION</span>
+
+                    <h2>Selalu terhubung dengan UNPAM Serang.</h2>
+
+                    <p>
+                        Gunakan kanal resmi kampus untuk memeriksa
+                        informasi dan pengumuman terbaru.
+                    </p>
+                </div>
+
+                <a
+                    href="https://serang.unpam.ac.id/"
+                    target="_blank"
+                    rel="noopener">
+                    Situs Resmi UNPAM ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-about">
+
+                <a class="brand footer-brand" href="#home">
+                    <span class="brand-mark">K</span>
+
+                    <span class="brand-copy">
+                        Kampus<span>Update</span>
+                        <small>UNPAM KAMPUS SERANG</small>
+                    </span>
+                </a>
+
+                <p>
+                    Portal informasi kampus untuk menyajikan berita,
+                    artikel, pengumuman, dan publikasi seputar
+                    Universitas Pamulang Kampus Serang.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+                <h4>JELAJAHI</h4>
+                <a href="#berita">Berita</a>
+                <a href="#artikel">Artikel</a>
+                <a href="#pengumuman">Pengumuman</a>
+                <a href="#profil">Profil Kampus</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>INFORMASI</h4>
+                <a href="#kategori">Kategori Informasi</a>
+                <a href="#redaksi">Ruang Redaksi</a>
+                <a href="https://serang.unpam.ac.id/" target="_blank" rel="noopener">Website UNPAM</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>
+                © <span id="currentYear"></span>
+                KampusUpdate · Proyek Pemrograman Web 1
+            </span>
+
+            <span>UNIVERSITAS PAMULANG KAMPUS SERANG</span>
+        </div>
+
+    </footer>
+
+    <!-- MODAL DETAIL PUBLIKASI -->
+    <div
+        class="publication-modal"
+        id="publicationModal"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle">
+
+        <div class="modal-dialog">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+                type="button"
+                aria-label="Tutup detail">
+                ×
+            </button>
+
+            <img
+                class="modal-image"
+                id="modalImage"
+                src="images/hero-kampus.jpg"
+                alt="">
+
+            <div class="modal-body">
+
+                <span class="modal-category" id="modalCategory"></span>
+
+                <h2 id="modalTitle"></h2>
+
+                <p class="modal-meta" id="modalMeta"></p>
+
+                <p class="modal-summary" id="modalExcerpt"></p>
+
+                <div class="modal-full-content" id="modalContent"></div>
+
+                <a
+                    class="modal-source"
+                    id="modalSource"
+                    href="#"
+                    target="_blank"
+                    rel="noopener"
+                    hidden>
+                    Baca sumber asli ↗
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFIKASI -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- JQUERY -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
